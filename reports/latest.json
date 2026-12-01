@@ -1,15 +1,15 @@
 {
-  "computed_at": "2026-11-25T13:57:48+00:00",
-  "snapshot": "2026-11-25",
+  "computed_at": "2026-12-01T23:37:46+00:00",
+  "snapshot": "2026-12-01",
   "target": "Mistral Large 4",
   "reference": "Frontière tous labos",
   "eci": {
-    "target_eci": 154.57,
+    "target_eci": 154.6,
     "match_date": "2025-11-26",
     "lag_months": 11.039014373716633,
     "ci90": [
-      10.017248459958932,
-      12.353182751540041
+      10.050102669404518,
+      12.42053388090349
     ],
     "lag_bounds": [
       10.57905544147844,
